@@ -1,6 +1,6 @@
 # Computer Science Journey
 
-This repository documents my learning journey and academic work in This repository contains my academic work and personal learning journey in **Computer Science at the [University of Brasília (UnB)](https://www.cic.unb.br/)**.
+This repository documents my learning journey and academic work in This repository contains my academic work and personal learning journey in **Computer Science at the [University of Brasília (UnB)](https://www.unb.br/)**.
 
 This repository contains:
 
@@ -62,6 +62,3 @@ A game project developed for **Introduction to Computer Systems (ISC)** at UnB.
 ## 📜 License
 
 This project is licensed under the MIT License — see the `LICENSE` file for details.
-
-
-![Visitors](https://komarev.com/ghpvc/?username=PauloHpr\&color=blue)
