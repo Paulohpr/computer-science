@@ -279,6 +279,88 @@ size_t LinkedList_size_slow(const LinkedList *L) {
 }
 
 size_t LinkedList_size(const LinkedList *L) {
-    return L -> size;
+        return L -> size;
 }
+
+int LinkedList_first_val(const LinkedList *L){
+    if(LinkedList_is_empty(L)){
+        fprintf(stderr, "ERROR in 'LinkedList_first_val'\n");
+        fprintf(stderr, "List is empty");
+        exit(EXIT_FAILURE); // termina o programa com um código de erro
+        // EXIT_FAILURE ==> stdlib.h
+    }
+    else{
+        return L -> begin -> val;
+    }
+
+}
+int LinkedList_last_val(const LinkedList *L){
+    if(LinkedList_is_empty(L)){
+        fprintf(stderr, "ERROR in 'LinkedList_last_val'\n");
+        fprintf(stderr, "List is empty");
+        exit(EXIT_FAILURE); // termina o programa com um código de erro
+        // EXIT_FAILURE ==> stdlib.h
+    }
+    else{
+        return L -> end -> val;
+    }
+}
+int LinkedList_get_val(const LinkedList *L, int index){
+    
+    //SNode *pos = L -> begin;
+    //SNode *prev = NULL;
+    
+    if (LinkedList_is_empty(L)){
+        fprintf(stderr, "ERROR in 'LinkedList_get_val'\n");
+        fprintf(stderr, "List is empty");
+        exit(EXIT_FAILURE); // termina o programa com um código de erro
+        // EXIT_FAILURE ==> stdlib.h
+    }
+    else if (index < 0 || index >= L -> size){
+        fprintf(stderr, "ERROR in 'LinkedList_get_val'\n");
+        fprintf(stderr, "Invalid index %d\n", index);
+        fprintf(stderr, "Try an index withing [0, %lu]\n", L -> size - 1);
+        exit(EXIT_FAILURE); // termina o programa com um código de erro
+        // EXIT_FAILURE ==> stdlib.h
+    }
+   else{
+        SNode *p = L -> begin;
+
+        for (int i = 0; i != index; i++) {
+            p = p -> next;
+        }
+
+        return p -> val;
+   }
+}
+
+//int LinkedList_insertion(LinkedList *L, int index, int val){
+//    if(LinkedList_empty(L)){
+//        fprintf(stderr, "ERROR in 'LinkedList_get_val'\n");
+//        fprintf(stderr, "List is empty");
+//        exit(EXIT_FAILURE); // termina o programa com um código de erro
+//        // EXIT_FAILURE ==> stdlib.h
+//    }
+//    else if (index < 0 || index >= L -> size){
+//        fprintf(stderr, "ERROR in 'LinkedList_get_val'\n");
+//        fprintf(stderr, "Invalid index %d\n", index);
+//        fprintf(stderr, "Try an index withing [0, %lu]\n", L -> size - 1);
+//        exit(EXIT_FAILURE); // termina o programa com um código de erro
+//        // EXIT_FAILURE ==> stdlib.h
+//    }
+//   else{
+//        SNode *p = L -> begin;
+//
+//        for (int i = 0; i != index; i++) {
+//            p = p -> next;
+//        }
+//
+//        // criar a 'caixa' do valor
+//        LinkedList_create(L, val);
+//   }
+//
+//
+//
+//}
+
 

@@ -37,6 +37,27 @@ void LinkedList_remove_all(LinkedList *L, int val);
 size_t LinkedList_size_slow(const LinkedList *L);
 size_t LinkedList_size(const LinkedList *L);
 
+int LinkedList_first_val(const LinkedList *L);
+int LinkedList_last_val(const LinkedList *L);
+int LinkedList_get_val(const LinkedList *L, int index);
+
+
+// as proximas funcoes a ser implementadas foram sugeridas
+// como exercicio, propostos na video (xavecoding - estrutura de dados 1)
+// --------------------------------------------------------------------------
+//• Contar o número de elementos da Lista; -> nesse caso a funcao size ja faz isso, pois ela retorna o tamanho da lista, size = numero de elementos
+//• Inserir um elemento em uma dada posição 
+//• Inverter uma lista
+//• Copiar/clonar uma lista;
+//• Apagar todos os elementos da lista
+//• Concatenar de duas listas;
+//• Ordenação de uma lista;
+//• Buscar um dado elemento na lista e retornar seu ponteiro;
+//• Inserção ordenada;
+// --------------------------------------------------------------------------
+
+//int LinkedList_insertion(LinkedList *L, int index, int val);
+
 
 
 #endif
