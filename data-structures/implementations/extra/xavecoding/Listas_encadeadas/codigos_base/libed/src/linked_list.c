@@ -10,7 +10,7 @@ typedef struct _snode {
 
 typedef struct _linked_list {
     SNode *begin;
-    Snode *end;
+    SNode *end;
     size_t size;
 } LinkedList;
 
@@ -28,7 +28,7 @@ LinkedList *LinkedList_create(){
     LinkedList *L = (LinkedList *) calloc(1, sizeof(LinkedList));
     L -> begin = NULL;
     L -> end = NULL;
-    L -> size = 0;
+    L -> size = 0; // opcional, apenas caso o problema precise saber o tamanho da lista, essa eh uma forma de implementar
     return L;
 }
 
@@ -326,41 +326,10 @@ int LinkedList_get_val(const LinkedList *L, int index){
    else{
         SNode *p = L -> begin;
 
-        for (int i = 0; i != index; i++) {
-            p = p -> next;
-        }
+        
 
         return p -> val;
    }
 }
-
-//int LinkedList_insertion(LinkedList *L, int index, int val){
-//    if(LinkedList_empty(L)){
-//        fprintf(stderr, "ERROR in 'LinkedList_get_val'\n");
-//        fprintf(stderr, "List is empty");
-//        exit(EXIT_FAILURE); // termina o programa com um código de erro
-//        // EXIT_FAILURE ==> stdlib.h
-//    }
-//    else if (index < 0 || index >= L -> size){
-//        fprintf(stderr, "ERROR in 'LinkedList_get_val'\n");
-//        fprintf(stderr, "Invalid index %d\n", index);
-//        fprintf(stderr, "Try an index withing [0, %lu]\n", L -> size - 1);
-//        exit(EXIT_FAILURE); // termina o programa com um código de erro
-//        // EXIT_FAILURE ==> stdlib.h
-//    }
-//   else{
-//        SNode *p = L -> begin;
-//
-//        for (int i = 0; i != index; i++) {
-//            p = p -> next;
-//        }
-//
-//        // criar a 'caixa' do valor
-//        LinkedList_create(L, val);
-//   }
-//
-//
-//
-//}
 
 

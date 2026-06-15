@@ -1,0 +1,91 @@
+Exercicio de fixação, enunciado gerado por ia. (Gemini 3.1 Pro)
+ 
+
+---
+
+### Parte 1: Implementação da Biblioteca
+
+Sua primeira tarefa é escrever o arquivo `linked_list.c` contendo a implementação exata de todas as assinaturas presentes no seu arquivo `.h`, incluindo as funções extras sugeridas nos comentários.
+
+**Requisitos estritos de implementação:**
+
+1. `Snode_create`
+2. `LinkedList_create`
+3. `LinkedList_destroy`
+4. `LinkedList_is_empty`
+5. `LinkedList_add_first`
+6. `LinkedList_add_last_slow`
+7. `LinkedList_add_last`
+8. `LinkedList_print`
+9. `LinkedList_remove_v1`
+10. `LinkedList_remove`
+11. `LinkedList_remove_all`
+12. `LinkedList_size_slow`
+13. `LinkedList_size`
+14. `LinkedList_first_val`
+15. `LinkedList_last_val`
+16. `LinkedList_get_val`
+17. `LinkedList_insert_at` (Inserir em posição)
+18. `LinkedList_reverse` (Inverter)
+19. `LinkedList_clone` (Clonar)
+20. `LinkedList_clear` (Apagar todos os elementos sem destruir a lista)
+21. `LinkedList_concat` (Concatenar duas listas)
+22. `LinkedList_sort` (Ordenar)
+23. `LinkedList_search` (Buscar e retornar ponteiro)
+24. `LinkedList_insert_sorted` (Inserção ordenada)
+
+---
+
+### Parte 2: A Questão de Programação (Cenário Prático)
+
+**Título: Sistema de Gerenciamento de Processos (PIDs)**
+
+Você foi encarregado de desenvolver o módulo de fila de processamento de um sistema operacional simples. Cada processo é representado por um ID inteiro (PID). Escreva um arquivo `main.c` que utilize **exclusivamente** a biblioteca que você implementou na Parte 1 para executar o roteiro abaixo, na exata ordem descrita.
+
+**Roteiro de Execução na função `main`:**
+
+1. **Inicialização:**
+* Crie uma lista chamada `FilaPrincipal`.
+* Imprima na tela se a lista está vazia (usando `LinkedList_is_empty`).
+
+
+2. **Carga de Trabalho Inicial:**
+* Adicione os PIDs `10`, `20` e `30` ao final da fila utilizando `LinkedList_add_last`.
+* Um processo crítico (PID `5`) chegou. Adicione-o ao início da fila usando `LinkedList_add_first`.
+* Um processo de um sistema legado (PID `40`) foi recebido. Adicione-o usando `LinkedList_add_last_slow`.
+* Imprima a lista na tela (`LinkedList_print`).
+
+
+3. **Auditoria de Tamanho e Acesso:**
+* Calcule e imprima o tamanho da fila usando `LinkedList_size` e `LinkedList_size_slow`.
+* Recupere e imprima o primeiro PID da fila (`LinkedList_first_val`), o último PID (`LinkedList_last_val`) e o PID que está no índice 2 (`LinkedList_get_val`).
+
+
+4. **Gerenciamento de Interrupções (Remoções):**
+* O processo `20` terminou. Remova-o usando `LinkedList_remove_v1`.
+* O processo crítico `5` terminou. Remova-o usando `LinkedList_remove`.
+* Um erro de loop gerou processos fantasmas. Insira o PID `99` três vezes em posições aleatórias da fila e, em seguida, utilize `LinkedList_remove_all` para eliminar todas as ocorrências do PID `99`.
+* Imprima a lista atualizada.
+
+
+5. **Operações Avançadas (Extras):**
+* Busque o PID `30` na fila e verifique se o ponteiro retornado não é nulo (`LinkedList_search`).
+* Insira um processo agendado (PID `15`) exatamente no índice 1 (`LinkedList_insert_at`).
+* O escalonador exigiu a inversão da fila. Inverta a `FilaPrincipal` (`LinkedList_reverse`).
+* Crie um backup da fila atual em uma nova lista chamada `FilaBackup` (`LinkedList_clone`).
+* Limpe todos os processos da `FilaPrincipal` (`LinkedList_clear`). Verifique se seu tamanho agora é zero.
+
+
+6. **Fusão e Ordenação:**
+* Crie uma terceira lista chamada `FilaSecundaria` e adicione os PIDs `50` e `60`.
+* Concatene a `FilaSecundaria` na `FilaBackup` (`LinkedList_concat`).
+* Ordene a `FilaBackup` de forma crescente (`LinkedList_sort`).
+* Insira o PID `25` na `FilaBackup` de forma que ela continue ordenada (`LinkedList_insert_sorted`).
+* Imprima a `FilaBackup` final.
+
+
+7. **Desligamento do Sistema:**
+* Destrua todas as listas criadas no programa (`LinkedList_destroy`) para garantir que não haja vazamento de memória.
+
+
+
