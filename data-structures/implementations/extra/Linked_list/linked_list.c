@@ -179,14 +179,53 @@ void LinkedList_remove(LinkedList *L, int val) {
 }
 
 void LinkedList_remove_all(LinkedList *L, int val){
+    if(!LinkedList_is_empty(L)){
+        SNode *prev = NULL;
+        SNode *pos = L -> begin;
 
+        while(pos != NULL){
+            if(pos -> val == val){
+                if(L -> end == pos){
+                    L -> end = prev;
+                }
+                if(L -> begin == pos){
+                    L -> begin = L -> begin -> next;
+                }
+                else{
+                    prev -> next = pos -> next;
+                }
+
+                free(pos);
+
+                if(prev == NULL)
+                    pos = L -> begin;
+                else
+                    pos = prev -> next;
+            }
+            else{
+                prev = pos;
+                pos = pos -> next;
+            }
+        }
+    }
 }
     
 
 
 void LinkedList_destroy(LinkedList **L_ref) {
+    LinkedList *L = *L_ref;
+    SNode *p = L -> begin;
 
+    SNode *aux = NULL;
 
+    while(p != NULL){
+        aux = p;
+        p = p -> next;    
+        free(aux);
+    }
+
+    free(L);
+    *L_ref = NULL;
 }
 
 
