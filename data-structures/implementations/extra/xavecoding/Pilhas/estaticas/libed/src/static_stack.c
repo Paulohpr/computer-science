@@ -43,7 +43,7 @@ bool StaticStack_is_full(const StaticStack *S) {
 }
 
 
-int StaticStack_is_push(StaticStack *S, int val) { 
+void StaticStack_is_push(StaticStack *S, int val) { 
     if(StaticStack_is_full(S)){
         fprintf(stderr, "ERROR in 'StaticStack_push'\n");
         fprintf(stderr, "A pilha esta cheia\n");

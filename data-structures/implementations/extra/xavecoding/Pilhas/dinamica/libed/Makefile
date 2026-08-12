@@ -18,7 +18,9 @@ libed: \
 	$(OBJ)/linked_list.o \
 	$(OBJ)/list.o \
 	$(OBJ)/circ_list.o \
-	$(OBJ)/static_stack.o
+	$(OBJ)/static_stack.o \
+	$(OBJ)/stack.o
+
 	ar -rcs $(LIB)/libed.a $(OBJ)/*.o
 
 

@@ -58,6 +58,11 @@ bool List_is_empty(const List *L) {
 }
 
 
+size_t List_size(const List *L) {
+    return L -> size;
+}
+
+
 void List_add_first(List *L, int val) {
     Node *p = Node_create(val);
     p->next = L->begin;
