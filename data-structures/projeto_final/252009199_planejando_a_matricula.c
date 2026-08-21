@@ -1,6 +1,4 @@
-/*Nome: Paulo Henrique Placido da Rocha
-Matricula: 252009199
-Questao 1 - Planejando a matricula*/
+/*Questao 1 - Planejando a matricula*/
 
 #include <stdio.h>
 #include <string.h>
