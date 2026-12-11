@@ -1,0 +1,35 @@
+// Q.1) Desenhe todas as arvores para os quatros elementos A, B, C, D.
+
+  A          A           A            A            A
+   \          \           \            \            \
+    B          B           C            D            D
+     \          \         / \          /            /
+      C          D       B   D        B            C
+       \        /                      \          /
+        D      C                        C        B
+
+    B            B
+   / \          / \
+  A   C        A   D
+       \          /
+        D        C
+
+      C          C
+     / \        / \
+    A   D      B   D
+     \        /
+      B      A
+
+
+      D          D           D            D            D
+     /          /           /            /            /
+    A          A           B            C            C
+     \          \         / \          /            /
+      B          C       A   C        A            B
+       \        /                      \          /
+        C      B                        B        A 
+
+// Q.2) Quais é o mínimo e máximo de nós para uma árvore de altura h?
+
+O Mínimo de nós é h e o máximo é 2^h - 1;
+

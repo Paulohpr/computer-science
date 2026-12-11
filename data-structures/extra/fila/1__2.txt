@@ -1,0 +1,7 @@
+1. O que e e como funciona uma estrutura do tipo fila? ´
+2. Em que situac¸oes uma fila pode ser utilizada?
+
+
+-- 1) R: uma fila é estrutura de dados que consiste em ter elementos adicionados sempre ao final da fila, e quando retirados, no inicio da fila. Podemos imaginar como se fosse uma fila de banco, ou uma fila de caixa no mercado e etc;
+
+-- 2) R: uma fila pode ser usada em inúmera situações, como por exemplo quando utilizamos uma impressora, tem uma fila ali, que gerencia qual página vai ser imprensa (qual "elemento" vai ser impresso)!

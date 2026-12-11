@@ -1,0 +1,16 @@
+1. O que e e para que serve uma pilha? 
+
+-- R) Uma pilha é um estrutura de dados, que consistem empilhar os elementos, ela é do tipo LIFO (Last in first out), ou seja o utlimo a ser empilhado eh o primeiro a ser desempilhado. 
+
+2. Em que situacoes uma pilha pode ser utilizada? 
+
+-- R) quando temos uma string com os caracteres ao contrario, empilhando os na ordem, e desempilhando, fazendo com q conseguimos reverter a string, o a deixando da forma correta
+
+
+3. Suponha que uma pilha possua 4 valores na seguinte ordem: 1, 2, 3 e 4. Qual seria
+a sequencia correta de operac¸ ˆ oes de inserc¸ ˜ ao (I) e eliminac¸ ˜ ao (E) para se obter os ˜
+registros na ordem 2 4 3 1? 
+
+-- R) I, I, E, I, I, E, E, E
+
+
