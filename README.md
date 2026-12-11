@@ -14,6 +14,7 @@ This repository contains:
 ## 📂 Project Structure
 
 ```bash
+
 📦 .
 ├── 📁 algorithms-and-computer-programming
 │   └── 📁 implementations
@@ -24,14 +25,45 @@ This repository contains:
 │       └── 📁 strings
 │
 ├── 📁 data-structures
-│   └── 📁 implementations
-│       ├── 📁 extra
-│       │   ├── 📁 Linked_list
-│       │   ├── 📁 neps_academy
-│       │   └── 📁 xavecoding
+│   ├── 📁 ds
+│   │   ├── 📁 extra-lab
+│   │   ├── 📁 lab
+│   │   ├── 📁 lab1
+│   │   ├── 📁 lab2
+│   │   ├── 📁 lab3
+│   │   ├── 📁 lab5
+│   │   └── 📁 lab6
+│   │
+│   ├── 📁 extra
+│   │   ├── 📁 arvores
+│   │   ├── 📁 arvores-2
+│   │   ├── 📁 dynamic
+│   │   ├── 📁 fila
+│   │   ├── 📁 Linked_list
+│   │   ├── 📁 listas
+│   │   ├── 📁 neps_academy
+│   │   ├── 📁 pilha_e_fila
+│   │   ├── 📁 pilhas
+│   │   ├── 📁 structs
+│   │   ├── 📁 tad
+│   │   └── 📁 xavecoding
+│   │
+│   ├── 📁 implementations
+│   │   ├── 📁 arvores_binarias
+│   │   ├── 📁 arvores_binarias_busca
+│   │   ├── 📁 pilha_e_fila
+│   │   ├── 📁 ponteiros_e_alocacao_dinamica
+│   │   ├── 📁 pontos_flutuantes_e_matrizes
+│   │   ├── 📁 recursao
+│   │   ├── 📁 sintaxe_e_variaveis_inteiras
+│   │   ├── 📁 string_e_operadores_booleanos
+│   │   └── 📁 tipo_abstrato_de_dados
+│   │
+│   └── 📁 projeto_final
 │
 ├── 📄 LICENSE
 └── 📄 README.md
+
 ```
 ---
 
